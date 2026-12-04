@@ -1,0 +1,5 @@
+﻿范围,数据年份,指标,数值,单位,来源,讲解备注
+四川,2023,电力平均二氧化碳排放因子,0.1564,kg CO₂/kWh,https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202512/W020251231726284332528.pdf#page=2,省级年度均值
+全国,2023,电力平均二氧化碳排放因子,0.5306,kg CO₂/kWh,https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202512/W020251231726284332528.pdf#page=1,全国年度均值
+甘孜雅江两河口,2025,标准化算力舱,6,个,https://www.sdicpower.com/gtdln/xwzx/gsdt/webinfo/2025/12/1767908642142248.htm,项目方投运公告
+甘孜雅江两河口,2025,电能使用效率（PUE）,<1.2,无量纲,https://www.sdicpower.com/gtdln/xwzx/gsdt/webinfo/2025/12/1767908642142248.htm,项目方公布值。机房总耗电量除以 IT 设备耗电量
